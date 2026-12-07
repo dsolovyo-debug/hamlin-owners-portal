@@ -2,7 +2,7 @@
 
 Read by Claude (Claude Code, scheduled hub runs), Gemini (Antigravity CLI `agy`) and any other coding agent.
 Owner: Dmitry (GitHub dsolovyo-debug). Part of the AI Collaboration Hub (Google Drive folder
-"AI Collaboration Hub"; ledger "00 Ledger"). Last updated 2026-12-05 by Claude. (Jules and Gemini CLI are retired for free accounts in 2026; don't use them.)
+"AI Collaboration Hub"; ledger "00 Ledger"). Last updated 2026-12-07 by Claude. (Jules and Gemini CLI are retired for free accounts in 2026; don't use them.)
 
 ## Where work comes from
 - **GitHub Issues are the work queue.** Labels say whose turn it is: `claude`, `gemini` (Gemini via
@@ -28,9 +28,11 @@ Owner: Dmitry (GitHub dsolovyo-debug). Part of the AI Collaboration Hub (Google 
 7. Don't change files that a sync or a bot owns (listed below) except as this file says.
 
 ## This repo
-- **PUBLIC repo that holds ONLY the password-encrypted `index.html`** (plus README, robots.txt and these agent instruction files).
+- **PUBLIC repo that holds ONLY the password-encrypted `index.html` and `plans.html`** (plus README, robots.txt and these agent instruction files).
+  Both are encrypted with the same salt (dist/.staticrypt.json), so "keep me signed in" covers both.
 - Deploy only by following RUNBOOK.md inside the newest hamlin-portal-source zip in the project's Drive folder:
-  build, encrypt, test unlock, then copy only `dist/index.html` here.
-- Never commit source, data, scripts, the zip or the password. The site never shows owner names, unit
+  build, encrypt, test unlock, then copy only `dist/index.html` and `dist/plans.html` here
+  (scripts/publish_to_repo.sh does the checks, copy, commit and push).
+- Never commit source, data, scripts, the Apps Script, the review key, the zip or the password. The site never shows owner names, unit
   numbers or unit-specific matters.
 
