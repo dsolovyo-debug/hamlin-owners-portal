@@ -11,7 +11,7 @@ What's inside:
 - **Water & sewer** — quarterly usage and cost from the Town of Needham's public bill records
 - **Documents** — clean, searchable transcriptions of the Master Deed, Declaration of Trust & By-Laws, Rules & Regulations and amendments
 - **Projects & News**, and **Building** facts
-- **Building plans** (`plans.html`) — the building's 1967 construction drawings, redrawn as clean, zoomable sheets (shown to owners once they have been checked)
+- **Plans** (`plans.html`, the Plans tab) — the building's 1967 construction drawings, redrawn as clean, zoomable sheets with drawing layers, the original scan for comparison and a measuring tool (a draft that is still being checked)
 
 ## How it's protected
 
